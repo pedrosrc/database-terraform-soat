@@ -5,7 +5,7 @@ variable "aws_region" {
 variable "db_name" {
   description = "Nome do banco de dados"
   type        = string
-  default     = "oficina-soat-db"
+  default     = "oficinadb"
 }
 
 variable "db_user" {
