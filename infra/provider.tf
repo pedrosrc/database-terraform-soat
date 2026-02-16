@@ -5,9 +5,9 @@ terraform {
       version = "~> 5.0"
     }
   }
-  
+
   backend "s3" {
-    bucket = "terraform-state-soat3"    
+    bucket = "terraform-state-soat3"
     key    = "rds/terraform.tfstate"
     region = "us-east-1"
   }
