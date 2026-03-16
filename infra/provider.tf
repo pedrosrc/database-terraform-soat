@@ -7,8 +7,8 @@ terraform {
   }
 
   backend "s3" {
-    bucket = "terraform-state-soat3"
-    key    = "rds/terraform.tfstate"
+    bucket = "oficina-estado-thiago-v3"
+    key    = "database/terraform.tfstate"
     region = "us-east-1"
   }
 }
